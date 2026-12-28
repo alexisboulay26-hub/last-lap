@@ -1,5 +1,5 @@
 /* Last Lap : garde le jeu sur l'appareil. La page est demandée au réseau d'abord (pour recevoir les mises à jour), le reste sort de la réserve. */
-const V = 'last-lap-e905e61efeb1', BASE = ['./', 'manifest.webmanifest', 'icons/icon-192.png'];
+const V = 'last-lap-57b3ce09d790', BASE = ['./', 'manifest.webmanifest', 'icons/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(L => Promise.all(L.filter(k => k.startsWith('last-lap-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 const garde = async (q, r) => { if (r && r.ok && r.type === 'basic') { try { await (await caches.open(V)).put(q, r.clone()); } catch (e) { /* plus de place : on joue quand même */ } } return r; };
