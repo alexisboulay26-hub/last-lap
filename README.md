@@ -8,7 +8,7 @@ A free 3D Formula 1 racing game that runs in the browser, on computer and on mob
 - No account needed: progress is saved on your device, race after race, and can be exported to a file
 
 Teams, drivers and sponsors are fictional. This game is not affiliated with any championship, circuit or manufacturer.
-All voices are synthetic and were invented for this game: none of them is meant to be a real person.
+The voices are synthetic: they were made with speech synthesis, from recordings that volunteers gave for exactly that purpose (Unmute Voice Donation Project and Kyutai’s own recordings, CC0). They are not the voices of real drivers, engineers or commentators.
 Data, fonts and voice credits are listed in the game, under Settings.
 
 ---
@@ -16,4 +16,4 @@ Data, fonts and voice credits are listed in the game, under Settings.
 Un jeu de course de Formule 1 en 3D, gratuit, sur ordinateur et sur mobile, en anglais ou en français.
 Un commentateur, votre ingénieur et votre pilote parlent pendant la course ; chacun peut être coupé dans les paramètres.
 La progression est enregistrée sur l'appareil, course après course, et peut être exportée dans un fichier.
-Toutes les voix sont synthétiques et inventées pour ce jeu.
+Les voix sont des voix de synthèse, créées à partir d’enregistrements que des volontaires ont donnés pour cet usage (projet de dons de voix Unmute et enregistrements de Kyutai, CC0). Ce ne sont pas celles de vrais pilotes, ingénieurs ou commentateurs.
